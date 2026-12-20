@@ -1,12 +1,3 @@
-//! hello-zig-api — a tiny HTTP API written in Zig.
-//!
-//! Endpoints:
-//!   GET /        -> {"message":"hello zig"}
-//!   GET /hello   -> {"message":"hello zig","name":<name>}
-//!   GET /health  -> {"status":"ok"}
-//!
-//! Built and tested with Zig 0.17.1.
-
 const std = @import("std");
 
 const default_port: u16 = 8080;
