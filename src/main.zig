@@ -33,8 +33,6 @@ pub fn main() !void {
     }
 }
 
-/// Serves every request on a single connection until the client goes away or
-/// asks for the connection to be closed.
 fn handleConnection(io: std.Io, stream: std.Io.net.Stream) !void {
     defer stream.close(io);
 
